@@ -12,8 +12,7 @@
 <g class="m">
 <text x="44" y="54" font-size="17" fill="#7f8ea8">erdrin# <tspan fill="#d7e0ef">whoami</tspan></text>
 <text x="42" y="112" font-size="46" font-weight="700" fill="#fff">Erdrin Pervizaj</text>
-<text x="44" y="148" font-size="19" fill="#ffb454">From fiber to users, one layer at a time.</text>
-<rect class="cur" x="512" y="132" width="10" height="20" fill="#ffb454"/>
+<text x="44" y="148" font-size="19" fill="#ffb454">From fiber to users, one layer at a time.<tspan class="cur">█</tspan></text>
 </g>
 <g transform="translate(672 38)">
 <rect width="184" height="92" rx="8" fill="#152038" stroke="#2b3b5c"/>
