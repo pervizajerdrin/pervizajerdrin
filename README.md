@@ -1,12 +1,15 @@
-### Hey 👋, I'm Erdrin
+<img src="./banner.svg" width="100%" alt="Erdrin Pervizaj. From fiber to users, one layer at a time.">
 
-**Thanks for visiting my GitHub profile.**
+### Hey 👋 I'm Erdrin. I work at layer 8 · Humans 🙋
 
-A few quick things about me:
+IT support at **SELISE Kosova**, with a background in networking and fiber optics.
 
-- 🔭 I work in **IT support** at **SELISE Kosova**
-- 🌐 My background is in **networking** and **fiber optics**
-- 🌱 I'm currently learning **Python** and studying for the **CCNA**
-- 🛠️ I build helpdesk and network tools in **Python** and **TypeScript**
-- 👯 I'm looking for **open-source projects** or **volunteer work**
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/erdrin-pervizaj)
+```console
+erdrin# show ip interface brief
+Interface         Status                  Protocol
+SELISE-Support    up                      up
+CCNA-Study        up                      up
+Python            up                      learning
+Open-Source       up                      listening
+Sleep             administratively down   down
+```
