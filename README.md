@@ -1,4 +1,4 @@
-<img src="./banner.svg?v=2" width="100%" alt="Erdrin Pervizaj. Reliable networks start at the physical layer.">
+<img src="https://raw.githubusercontent.com/pervizajerdrin/pervizajerdrin/b2004ab4c56530907b7a5f906de56a6de82e75a9/banner.svg" width="100%" alt="Erdrin Pervizaj. IT Support at SELISE Kosova. Networking, Fiber Optics and Windows Support.">
 
 ## IT Support & Network Infrastructure
 
