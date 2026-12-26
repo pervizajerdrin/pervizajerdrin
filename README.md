@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Erdrin Pervizaj. From fiber to users, one layer at a time.">
+<img src="./banner.svg?v=2" width="100%" alt="Erdrin Pervizaj. Reliable networks start at the physical layer.">
 
 ## IT Support & Network Infrastructure
 
@@ -8,12 +8,11 @@ I’m learning Python and preparing for the **Cisco CCNA 200-301** exam, with a 
 
 ---
 
-<a href="https://www.youtube.com/@Route-by-Erdrin"><img align="left" src="https://yt3.googleusercontent.com/uGJN_4MoJvpznyBwlm3Tp9P1vD9KcB1oxSc3DIasjRweEroLhfbM5OjCP-8Gl7mEwRdtRNSsi3Q=s160-c-k-c0x00ffffff-no-rj" width="68" height="68" alt="Route by Erdrin channel logo"></a>
+<p align="center">
+  <a href="https://www.youtube.com/@Route-by-Erdrin"><img src="https://yt3.googleusercontent.com/uGJN_4MoJvpznyBwlm3Tp9P1vD9KcB1oxSc3DIasjRweEroLhfbM5OjCP-8Gl7mEwRdtRNSsi3Q=s160-c-k-c0x00ffffff-no-rj" width="72" height="72" alt="Route by Erdrin channel logo"></a><br>
+  <strong><a href="https://www.youtube.com/@Route-by-Erdrin">Route by Erdrin</a></strong> · YouTube
+</p>
 
-**[Route by Erdrin](https://www.youtube.com/@Route-by-Erdrin)** · YouTube
+<p align="center">I share walkthroughs on network troubleshooting, Active Directory, Group Policy, and DHCP.</p>
 
-I share walkthroughs on network troubleshooting, Active Directory, Group Policy, and DHCP.
-
-<br clear="left">
-
-[LinkedIn](https://www.linkedin.com/in/erdrin-pervizaj/) · [YouTube](https://www.youtube.com/@Route-by-Erdrin)
+<p align="center"><a href="https://www.linkedin.com/in/erdrin-pervizaj/">LinkedIn</a> · <a href="https://www.youtube.com/@Route-by-Erdrin">YouTube</a></p>
