@@ -1,29 +1,26 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-label="Erdrin Pervizaj. Route by Erdrin. Networking, Fiber Optics and Windows Support.">
-  <defs>
-    <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081424"/><stop offset="1" stop-color="#112d48"/></linearGradient>
-    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#85c5ff" opacity=".16"/></pattern>
-    <style>
-      text{font-family:'Segoe UI',Arial,sans-serif}
-      .signal{stroke-dasharray:24 376;animation:flow 5s linear infinite}
-      @keyframes flow{to{stroke-dashoffset:-400}}
-      @media(prefers-reduced-motion:reduce){.signal{animation:none}}
-    </style>
-  </defs>
-  <rect width="900" height="250" rx="16" fill="url(#bg)"/>
-  <path fill="url(#grid)" d="M548 0H885Q900 0 900 16V234Q900 250 884 250H548Z"/>
-  <g fill="none" stroke-width="2" stroke-linecap="round">
-    <path d="M643 250v-81l20 -20H720" stroke="#508cc5" opacity=".65"/>
-    <path d="M623 250v-81l32 -32H720" stroke="#508cc5" opacity=".65"/>
-    <path d="M603 250v-81l44 -44H720" stroke="#ff913f" opacity=".65"/>
-    <path d="M583 250v-81l56 -56H720" stroke="#508cc5" opacity=".65"/>
-    <path d="M563 250v-81l68 -68H720" stroke="#508cc5" opacity=".65"/>
-    <path class="signal" d="M603 250v-81l44 -44H720" stroke="#ffc176"/>
-    <path d="M800 101h26l65 -65h9M800 113h34l66 -66M800 125h100M800 137h34l66 66M800 149h26l65 65h9" stroke="#3976a6"/>
-    <path class="signal" d="M800 125h100" stroke="#ffac5b" style="animation-delay:-1.5s"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 244" role="img" aria-label="Erdrin Pervizaj · IT support and network infrastructure · Route by Erdrin">
+<defs>
+  <clipPath id="paper"><rect width="960" height="244" rx="14"/></clipPath>
+  <clipPath id="mark"><rect x="39" y="19" width="58" height="51" rx="8"/></clipPath>
+  <linearGradient id="ink"><stop stop-color="#163653" stop-opacity="0"/><stop offset=".45" stop-color="#163653" stop-opacity=".42"/><stop offset="1" stop-color="#163653" stop-opacity=".63"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#163653" stroke-opacity=".12" fill="none"/></pattern>
+  <path id="ridge" d="M475 255C559 202 521 131 598 103S648 25 699 -1S812 31 844 -50S972 -81 1025 -118"/>
+  <g id="lines"><use xlink:href="#ridge"/><use xlink:href="#ridge" x="9" y="7"/><use xlink:href="#ridge" x="18" y="14"/><use xlink:href="#ridge" x="27" y="21"/><use xlink:href="#ridge" x="36" y="28" stroke-width="1.7"/></g>
+  <path id="route" d="M524 262L588 198Q594 192 604 192H654Q663 192 669 186L747 108Q753 102 763 102H819Q829 102 835 96L887 44"/>
+  <g id="station"><circle r="8" fill="#fff7e6" stroke="#102840" stroke-width="3"/><circle r="3" fill="#dc530e"/></g>
+  <style>text{font-family:'Segoe UI',Arial,sans-serif;fill:#091e35}.flow{animation:run 6s linear infinite}@keyframes run{to{stroke-dashoffset:-480}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style>
+</defs>
+<g clip-path="url(#paper)">
+  <rect width="960" height="244" fill="#fff7e6"/>
+  <rect x="520" width="440" height="244" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="1.05">
+    <use xlink:href="#lines" x="-45" y="-35"/><use xlink:href="#lines"/><use xlink:href="#lines" x="45" y="35"/><use xlink:href="#lines" x="90" y="70"/>
+    <use xlink:href="#lines" x="135" y="105"/><use xlink:href="#lines" x="180" y="140"/><use xlink:href="#lines" x="225" y="175"/><use xlink:href="#lines" x="270" y="210"/>
   </g>
-  <clipPath id="avatar"><circle cx="756" cy="125" r="68"/></clipPath>
-  <circle cx="756" cy="125" r="76" fill="#081424" stroke="#447398" stroke-width="2"/>
-  <image x="681" y="50" width="150" height="150" clip-path="url(#avatar)" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9Y
+  <g fill="none" stroke-linecap="round"><use xlink:href="#route" stroke="#fff7e6" stroke-width="14"/><use xlink:href="#route" stroke="#d9510d" stroke-width="7"/><use xlink:href="#route" class="flow" stroke="#ffc079" stroke-width="3" stroke-dasharray="18 462"/></g>
+  <use xlink:href="#station" x="625" y="192"/><use xlink:href="#station" x="707" y="148"/><use xlink:href="#station" x="793" y="102"/>
+  <circle cx="887" cy="44" r="21" fill="#fff7e6" stroke="#d9510d" stroke-width="2"/><circle cx="887" cy="44" r="13" fill="#d9510d"/><circle cx="887" cy="44" r="5" fill="#fff7e6"/>
+  <image clip-path="url(#mark)" x="27" y="4" width="81" height="81" xlink:href="data:image/jpeg;base64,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
@@ -33,8 +30,8 @@ fr2L9CzqSvz1yKfz8yx5Wo/XsUzM959qMtY4yhhw+KoaYGzb75S06lwta3Duf4rN4llhialN9DT4fgyb
 INx5cXEi3E20XKLg7eSOXK5w7Hq/DsE8GuoZFT6m/gVvd7Cv2uH1gUozz8ai5gPx9hX7XD6wKUZ5rf4V+mX9HH8e/XD+GUREXWOCbS15BZ5WwsU44HzJ+RWhcX1MSoqokDDBX0lPiFHPSVsMdRSzsMcsUrd5r2kWLSOYIXGYhs92dYdTGor8s5dpYAQ0yTU0bG3PAXK7pcXtcpZ6rJdQKeJ0hilZK8N13Wg6nxD+SpkySxwco/RDMGKOXLGEnSbo+XR4NspoqqGqpKLKcNTA9ssUjGxBzHNNw4HkQQCuK2sYlR4nmxk+HVMVVA2lYwyRODm72882uOOhC41VAXA2N+exDhJHrNTwrHq5PMjJsxy91G5o4kEKSFLm7LopYQcbw5pEbbg1DQRpzF1HF3FUS9balr3xV2O3dCG5x5Oqv80SU99+XPD2Geks/qnvvy54ewz0ln9VGtUWv3SfxRg9hxfNnsG1zHsIxLLMNPh2JUlVP2U1xZDK
 HkANdc6cAvH0RYs+Z5582dTU1Y6uPy4uyuioiy0tPNVVEUFNE+WeQhjI2C5ceQSTS3XVn08n0clfmrCIIW3eaqN56GtdvOP2NKk1x6elcbs8yZHlqnNTV7suKTN3XvGoibx3G/wuefisuyXodHXlhx/592eO8V247OVeX2XT+QiItpzDaVHDeaQqotYk1SLGxRZZm/KHnWJZZR4uhqdhDwIREAnju0vIfYRmxbA4j2Lq+opm/wC187mj6Pzjl4uHmX93Ur18F+UMuve5zsFoC4kknrI1K5Wx4apy5Y3R3dPxl4ocMyuuzI228SEKSPvOy34EoPuggyblvwJQfdBI9ryfJGv33D8X+CNtkspJe83LfgSg+6Ce83LfgSg+6CnteT5Inv2L4v8ABGxFJP3m5b8CUH3QT3m5b8C0H3QU9ryfJE9+xfF/gjlTU81XVR09LE+aokdusjYLucej+9F7xs8yVDlynFVWbsuKyNs5/ERD6Df/AE8/
 EulwvBsMwsuOG0FLSl3wnQxBpPQTxK31s1dFYXzk7Zzd/wAVlsry4Ko/7CIi6ByQro27zuhWrYjbut6VeEeTKydFyIi0CwsEjN03HBZ0IuLFVlHkgp0aqK+SMt1HBWLO010GJ2EREAhEVVKZCiKtksjTIURVsllOLIURLKqnEhRFVZI4+bvsRUGwN0ImW7o+ZZURaIx4qkLbsIiIgCIihAsbo76tWREGrCnRrkEcQqLZIB4qwxDkbKjg/oWUjCivMbh0q0tI4gqtNFrKIiIBCKoa48irhGTx0RSbBaLFVrS7gsrYwOOqvVlD7lXL7FrGBvSVciJiVFLsIiKEP//Z"/>
-  <rect x="46" y="54" width="26" height="4" rx="2" fill="#ff984d"/>
-  <text x="85" y="61" fill="#ffaf69" font-size="15" font-weight="700" letter-spacing="2.5">ROUTE BY ERDRIN</text>
-  <text x="42" y="136" fill="#f6f9ff" font-size="62" font-weight="700" letter-spacing="-2">Erdrin Pervizaj</text>
-  <text x="46" y="187" fill="#c7d9ec" font-size="22">Networking · Fiber Optics · Windows Support</text>
+  <text x="107" y="51" font-size="16" font-weight="700" letter-spacing="3">ROUTE BY ERDRIN</text>
+  <text x="40" y="148" font-size="70" font-weight="750" letter-spacing="-3">Erdrin Pervizaj<tspan fill="#d9510d">.</tspan></text>
+  <text x="45" y="199" font-size="24" font-weight="500">IT Support &amp; Network Infrastructure</text>
+</g>
 </svg>
