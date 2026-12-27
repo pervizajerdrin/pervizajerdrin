@@ -1,18 +1,13 @@
-<img src="https://raw.githubusercontent.com/pervizajerdrin/pervizajerdrin/21457a9d09132ab845841e69c4fc3f701e34ba71/banner.svg" width="100%" alt="Erdrin Pervizaj. Route by Erdrin. Networking, Fiber Optics and Windows Support.">
+<a href="https://www.youtube.com/@Route-by-Erdrin"><img src="https://raw.githubusercontent.com/pervizajerdrin/pervizajerdrin/fb3acb197cae6f900d7aab744f8dc3fc7c16d00a/banner.svg" width="100%" alt="Erdrin Pervizaj · IT support and network infrastructure · Route by Erdrin"></a>
 
-## IT Support & Network Infrastructure
+I work in IT support at **SELISE Kosova** and have a background in fiber optics. I’m currently studying for the **Cisco CCNA** and building network troubleshooting tools in Python.
 
-I work in IT support at **SELISE Kosova**. My background in fiber optics and networking shapes how I troubleshoot connectivity issues, from the physical connection to the services people rely on.
+### What I’m working on
 
-I’m learning Python and preparing for the **Cisco CCNA 200-301** exam, with a focus on subnetting, routing, and switching.
+**[fault](https://github.com/pervizajerdrin/fault)** &nbsp; · &nbsp; Python for Windows  
+Reconnecting often fixes a network outage before I can see what went wrong. I built `fault` to compare two snapshots and spot changes like a missing default route or a different DNS server.
 
----
+**[How Does This Video Reach Your Phone?](https://www.youtube.com/shorts/av4xPWlaghk)** &nbsp; · &nbsp; YouTube Short  
+I use the video you’re watching to explain how data gets to your phone.
 
-<p align="center">
-  <a href="https://www.youtube.com/@Route-by-Erdrin"><img src="https://yt3.googleusercontent.com/uGJN_4MoJvpznyBwlm3Tp9P1vD9KcB1oxSc3DIasjRweEroLhfbM5OjCP-8Gl7mEwRdtRNSsi3Q=s160-c-k-c0x00ffffff-no-rj" width="72" height="72" alt="Route by Erdrin channel logo"></a><br>
-  <strong><a href="https://www.youtube.com/@Route-by-Erdrin">Route by Erdrin</a></strong> · YouTube
-</p>
-
-<p align="center">I share walkthroughs on network troubleshooting, Active Directory, Group Policy, and DHCP.</p>
-
-<p align="center"><a href="https://www.linkedin.com/in/erdrin-pervizaj/">LinkedIn</a> · <a href="https://www.youtube.com/@Route-by-Erdrin">YouTube</a></p>
+[Route by Erdrin on YouTube](https://www.youtube.com/@Route-by-Erdrin) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/erdrin-pervizaj/)
